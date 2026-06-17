@@ -1,0 +1,35 @@
+:root {
+  --accent: #38bdf8;
+  --text-muted: #94a3b8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll Animation Hooks managed by React useEffect */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.7s ease-out;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button hover effects */
+.btn-accent:hover {
+  background-color: rgba(56, 189, 248, 0.1) !important;
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+/* Custom list bullet elements */
+#projects li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
